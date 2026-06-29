@@ -1,0 +1,485 @@
+@import url("/assets/modern-normalize.min.css");
+
+@import url("/assets/tabler-icons/font.css");
+
+// Font imports
+@font-face {
+  font-family: "SplineSansMono";
+  src: url("/assets/fonts/SplineSansMono-VariableFont_wght.ttf");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "SplineSansMono";
+  src: url("/assets/fonts/SplineSansMono-Italic-VariableFont_wght.ttf");
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "InterVariable";
+  src: url("/assets/fonts/InterVariable.ttf");
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "InterVariable";
+  src: url("/assets/fonts/InterVariable-Italic.ttf");
+  font-style: italic;
+}
+
+// Colour palette
+$colour-red: oklch(0.75 0.1 15deg);
+$colour-orange: oklch(0.75 0.1 45deg);
+$colour-yellow: oklch(0.75 0.1 75deg);
+$colour-green: oklch(0.75 0.1 135deg);
+$colour-cyan: oklch(0.75 0.1 180deg);
+$colour-blue: oklch(0.75 0.1 240deg);
+$colour-purple: oklch(0.75 0.1 285deg);
+$colour-pink: oklch(0.75 0.1 360deg);
+$colour-grey: oklch(0.75 none none);
+$colour-accent: oklch(0.75 0.1 188deg);
+
+// UI colours
+$colour-bg-1: oklch(from $colour-accent 0.18 0.02 h); // bg colour
+$colour-bg-2: oklch(from $colour-accent 0.225 0.03 h); // text blocks
+$colour-fg-1: oklch(from $colour-accent 0.98 0.02 h); // fg text colour
+$colour-fg-2: oklch(from $colour-accent l c h); // accent colour
+$colour-fg-3: oklch(from $colour-accent 0.74 0.01 h);
+$colour-a11y: oklch(from $colour-green l 0.2 h); // a11y highlight
+$colour-fg-disabled: oklch(from $colour-accent 0.5 0.01 h); // disabled
+
+/* Colour classes */
+.cr-background {
+  color: $colour-bg-1;
+}
+
+.cr-background-alt {
+  color: $colour-bg-2;
+}
+
+.cr-foreground {
+  color: $colour-fg-1;
+}
+
+.cr-accent {
+  color: $colour-accent;
+}
+
+.cr-highlight {
+  color: $colour-a11y;
+}
+
+.cr-grey {
+  color: $colour-grey;
+}
+
+.cr-red {
+  color: $colour-red;
+}
+
+.cr-orange {
+  color: $colour-orange;
+}
+
+.cr-yellow {
+  color: $colour-yellow;
+}
+
+.cr-green {
+  color: $colour-green;
+}
+
+.cr-cyan {
+  color: $colour-cyan;
+}
+
+.cr-blue {
+  color: $colour-blue;
+}
+
+.cr-purple {
+  color: $colour-purple;
+}
+
+.cr-pink {
+  color: $colour-pink;
+}
+
+.cr-disabled {
+  color: $colour-fg-disabled;
+}
+
+@keyframes cr-rainbow {
+  0% {
+    color: $colour-red;
+  }
+  17% {
+    color: $colour-orange;
+  }
+  33% {
+    color: $colour-yellow;
+  }
+  50% {
+    color: $colour-green;
+  }
+  67% {
+    color: $colour-blue;
+  }
+  83% {
+    color: $colour-purple;
+  }
+  100% {
+    color: $colour-red;
+  }
+}
+
+.cr-rainbow {
+  animation: cr-rainbow 2s infinite linear;
+  text-shadow: 0 0 2px;
+}
+
+:root {
+  color-scheme: dark;
+  font-family: "SplineSansMono", monospace;
+}
+
+// define backdrop for all pages (not content)
+body {
+  background-color: black;
+  color: $colour-fg-1;
+  font-weight: 300;
+  border-image: linear-gradient(
+      90deg,
+      $colour-red,
+      $colour-orange,
+      $colour-yellow,
+      $colour-green,
+      $colour-blue,
+      $colour-purple
+    )
+    1 / 3px 0 0 0;
+  padding: 25px;
+}
+
+// define h1 style
+h1 {
+  background-color: $colour-fg-2;
+  color: $colour-bg-1;
+  font-size: inherit;
+  width: fit-content;
+  padding: 0.2ch 1ch;
+  font-weight: 500;
+  margin-top: 0;
+}
+
+// define h1 style for page headers
+h1.cr-page-title-header {
+  margin: 10px 0;
+}
+
+// define other header styles
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: $colour-fg-2;
+  font-size: inherit;
+  margin: 10px 0 0 0;
+  font-weight: 500;
+}
+
+h2::before {
+  content: "## ";
+}
+
+h3::before {
+  content: "### ";
+}
+
+h4::before {
+  content: "#### ";
+}
+
+h5::before {
+  content: "##### ";
+}
+
+h6::before {
+  content: "###### ";
+}
+
+// define link style
+a {
+  color: $colour-fg-1;
+}
+
+a:hover {
+  animation: cr-rainbow 1s infinite linear;
+  text-shadow: 0 0 2px;
+}
+
+abbr:hover {
+  cursor: help;
+}
+
+// picture styles
+figure {
+  max-width: 100%;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  flex-flow: column;
+}
+
+figcaption {
+  text-align: center;
+  font-style: italic;
+  font-size: small;
+  padding: 3px;
+}
+
+img.cr-image {
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 100%;
+  margin-bottom: 5px;
+}
+
+// style titlebar used on all pages
+.cr-titlebar {
+  max-width: 825px;
+  margin: auto;
+  min-height: 24px;
+  padding: 10px 15px;
+  font-size: 10pt;
+  font-family: "InterVariable", sans-serif;
+  border-radius: 12px 12px 0 0;
+  text-shadow: none;
+  background-color: $colour-bg-2;
+  //text-align: center;
+}
+
+.cr-window-controls .ti {
+  font-size: 12pt;
+  padding-left: 5px;
+}
+
+.cr-window-controls {
+  float: right;
+}
+
+// div centring
+.cr-wrapper {
+  max-width: 825px;
+  margin: auto;
+  padding: 15px 15px 5px 15px;
+  background: $colour-bg-1;
+  border-radius: 0 0 12px 12px;
+}
+
+// footer style
+.cr-footer {
+  color: $colour-fg-1;
+  margin-top: 10px;
+  margin-bottom: 0;
+  text-decoration: none;
+  display: inline-block;
+  width: 100%;
+}
+
+.cr-footer-link {
+  color: $colour-fg-3;
+}
+
+.cr-horizontal-rule {
+  width: 100%;
+  text-align: center;
+  color: $colour-fg-3;
+}
+
+// add icon at end of external links
+.cr-link-external::after {
+  font-family: "tabler-icons", sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  content: "\2006\ea99";
+}
+
+// blockquote styling
+.cr-block {
+  background-color: $colour-bg-2;
+  padding: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  text-decoration: none;
+  display: inline-block;
+  width: 100%;
+  border-radius: 0;
+}
+
+.cr-footnote {
+  font-size: small;
+  color: $colour-fg-3;
+}
+
+// button styling
+.cr-button {
+  color: $colour-fg-1;
+  padding-bottom: 7px;
+  margin: 10px 0;
+  text-decoration: none;
+  display: inline-block;
+  width: 100%;
+  border-bottom: 1px dashed $colour-fg-1;
+}
+
+.cr-button-urgent {
+  @extend .cr-button;
+  color: $colour-red;
+  border-bottom: 1px dashed $colour-red;
+}
+
+.cr-button-icon {
+  float: right;
+}
+
+// page header styling
+.cr-header {
+  color: $colour-fg-2;
+  font-size: inherit;
+  font-style: normal;
+  margin: 0px 0 10px 0;
+}
+
+// notice styling
+.cr-notice {
+  background: repeating-linear-gradient(
+    -45deg,
+    oklch(from $colour-red 0.35 0.12 h),
+    oklch(from $colour-red 0.35 0.12 h) 10px,
+    oklch(from $colour-red 0.3 0.12 h) 10px,
+    oklch(from $colour-red 0.3 0.12 h) 20px
+  );
+  color: #ffffff;
+  padding: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: inline-block;
+  width: 100%;
+}
+
+.cr-header-link {
+  text-decoration: none;
+  font-style: normal;
+  color: $colour-fg-2;
+}
+
+// make a11y descs invisible
+.cr-a11y-desc {
+  clip: rect(0 0 0 0);
+  clip-path: inset(50%);
+  height: 1px;
+  overflow: hidden;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+// a11y focus indicator
+:focus-visible {
+  outline: $colour-a11y solid 4px;
+  outline-offset: 5px;
+  transition-duration: 0ms;
+}
+
+// list bulletpoint
+ul {
+  list-style-type: "*  ";
+}
+
+// code block styling
+.cr-code {
+  border-left: 1px solid $colour-fg-2;
+  background-color: $colour-bg-2;
+  font-family: "SplineSansMono", monospace;
+  padding: 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: inline-block;
+  width: 100%;
+  white-space: preserve nowrap;
+  overflow: scroll;
+}
+
+// create container for name wordart
+.cr-code-name-container {
+  container: nameart / inline-size;
+}
+
+// word art styling
+.cr-code-name {
+  font-family: "SplineSansMono", monospace;
+  font-size: 1.699cqw;
+  padding: 1px 0;
+  white-space: preserve nowrap;
+  animation: cr-rainbow 2.5s infinite linear;
+  text-shadow: 0 0 2cqw;
+}
+
+// other blockquote styling
+.cr-blockquote {
+  border-left: 1px solid $colour-fg-2;
+  background-color: $colour-bg-2;
+  padding: 0 15px;
+  margin-top: 20px;
+  margin-bottom: 20px;
+  display: inline-block;
+  width: 100%;
+}
+
+// 88x31 badge styling
+.cr-badge {
+  vertical-align: top;
+  display: inline-block;
+  *display: inline;
+  zoom: 1;
+  padding-top: 3px;
+  image-rendering: auto;
+  image-rendering: crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: -webkit-optimize-contrast;
+}
+
+// badge bar styling
+.cr-badge-bar {
+  width: 100%;
+  padding-top: 15px;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: justify;
+  text-align-last: center;
+  font-size: 0;
+}
+
+// stretch element for badge bar
+.cr-stretch {
+  width: 100%;
+  display: inline-block;
+  font-size: 0;
+  line-height: 0;
+}
+
+// selection highlight
+::selection {
+  color: $colour-bg-1;
+  background-color: $colour-fg-2;
+  text-shadow: none;
+}
+
+// selection highlight for h1 elements
+h1::selection {
+  color: $colour-fg-2;
+  background-color: $colour-bg-1;
+}
