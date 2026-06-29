@@ -11,7 +11,9 @@ if (isNeocities) {
 }
 
 module.exports = nextConfig = {
-  output: "export",
+  output: "standalone",
   assetPrefix: ASSET_PREFIX,
   basePath: BASE_PATH,
 };
+
+import("@opennextjs/cloudflare").then((m) => m.initOpenNextCloudflareForDev());

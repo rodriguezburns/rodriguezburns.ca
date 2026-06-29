@@ -146,9 +146,9 @@ const GifBadgeBar = () => {
         src="/assets/badges/rainbow.gif"
       />
       <GifBadgeButton
-        href="https://neocities.org"
-        title="hosted on Neocities!"
-        src="/assets/badges/neocities.gif"
+        href="https://tech.lgbt/@sgertuuiop"
+        title="I'm on Mastodon!"
+        src="/assets/badges/mastodon-flat.png"
       />
       <GifBadgeButton
         href="/copyright"
