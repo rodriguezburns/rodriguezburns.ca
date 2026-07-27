@@ -30,7 +30,7 @@ export default function Home() {
         icon="brand-flickr"
       />
       <ExtButton
-        href="https://bsky.app/profile/sgertuuiop.neocities.org"
+        href="https://bsky.app/profile/sgertuuiop.bsky.social"
         title="Bluesky †"
         icon="brand-bluesky"
       />
