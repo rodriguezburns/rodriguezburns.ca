@@ -133,12 +133,17 @@ const GifBadgeBar = () => {
       <GifBadgeButton
         href="https://rodriguezburns.ca"
         title="it's me :)"
-        src="/assets/badges/rodriguezburns-placeholder.png"
+        src="/assets/badges/rodriguezburns.gif"
       />
       <GifBadgeButton
         href="https://en.wikipedia.org/wiki/Pronoun"
         title="I use he/him pronouns!"
         src="/assets/badges/hehim.png"
+      />
+      <GifBadgeButton
+        href="https://canada.ca"
+        title="I am Canadian! Je suis canadien!"
+        src="/assets/badges/canadian.gif"
       />
       <GifBadgeButton
         href="https://deltarune.com"
@@ -161,14 +166,9 @@ const GifBadgeBar = () => {
         src="/assets/badges/wcag-new.png"
       />
       <GifBadgeButton
-        href="https://archlinux.org"
-        title="i use arch btw!"
-        src="/assets/badges/archlinux.gif"
-      />
-      <GifBadgeButton
-        href="https://librewolf.net"
-        title="tested on librewolf!"
-        src="/assets/badges/librewolf.png"
+        href="https://apple.com/ca"
+        title="my computer was Designed by Apple in California!"
+        src="/assets/badges/macmade-wht.gif"
       />
       <GifBadgeButton
         href="https://queensu.ca"

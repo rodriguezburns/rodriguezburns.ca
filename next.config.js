@@ -11,7 +11,7 @@ if (isNeocities) {
 }
 
 module.exports = nextConfig = {
-  output: "standalone",
+  output: "export",
   assetPrefix: ASSET_PREFIX,
   basePath: BASE_PATH,
 };
