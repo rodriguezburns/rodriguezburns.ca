@@ -64,10 +64,12 @@ const Layout: FC<props> = ({
       <div className="cr-body">
         <div className="cr-root">
           <div className="cr-titlebar" aria-hidden>
-            <i className="ti ti-terminal-2" /> Terminal
-            <div className="cr-window-controls">
-              <i className="ti ti-x" />
-            </div>
+            <span className="cr-window-controls">
+              <i className="ti ti-circle-filled cr-red-window" />{" "}
+              <i className="ti ti-circle-filled cr-yellow-window" />{" "}
+              <i className="ti ti-circle-filled cr-green-window" />
+            </span>
+            <span className="cr-window-hint">⌥⌘1</span> rodriguezburns.ca
           </div>
           <div className="cr-wrapper">
             <main>

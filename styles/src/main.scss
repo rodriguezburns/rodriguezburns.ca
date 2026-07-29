@@ -252,22 +252,29 @@ img.cr-image {
   max-width: 825px;
   margin: auto;
   min-height: 24px;
-  padding: 10px 15px;
+  padding: 10px 10px;
   font-size: 10pt;
   font-family: "InterVariable", sans-serif;
   border-radius: 12px 12px 0 0;
   text-shadow: none;
   background-color: $colour-bg-2;
+  font-weight: 500;
+  color: oklch(from $colour-accent 0.74 0.04 h);
   //text-align: center;
 }
 
-.cr-window-controls .ti {
-  font-size: 12pt;
-  padding-left: 5px;
+.cr-window-controls {
+  //font-size: 12pt;
+  padding-right: 7px;
+  //float: left;
 }
 
-.cr-window-controls {
+.cr-window-hint {
+  font-weight: 500;
+  color: oklch(from $colour-accent 0.5 0.04 h);
+  padding: 0 5px;
   float: right;
+  font-size: 8pt;
 }
 
 // div centring
@@ -482,4 +489,16 @@ ul {
 h1::selection {
   color: $colour-fg-2;
   background-color: $colour-bg-1;
+}
+
+.cr-red-window {
+  color: #ff605c;
+}
+
+.cr-yellow-window {
+  color: #ffbd44;
+}
+
+.cr-green-window {
+  color: #00ca4e;
 }
