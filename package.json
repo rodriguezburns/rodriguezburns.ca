@@ -3,44 +3,30 @@
   "version": "1.13.0-perpetualbeta",
   "private": true,
   "scripts": {
-    "build": "next build",
-    "dev": "next dev",
+    "build": "next build --webpack",
+    "dev": "next dev --webpack",
     "start": "next start",
     "lint": "next lint",
-    "export": "next export",
-    "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
-    "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
-    "upload": "opennextjs-cloudflare build && opennextjs-cloudflare upload",
-    "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"
+    "export": "next export"
   },
   "dependencies": {
     "@types/node": "20.4.4",
     "@types/react": "18.2.15",
     "@types/react-dom": "18.2.7",
-    "eslint": "8.45.0",
-    "eslint-config-next": "15.5.16",
+    "eslint": "^10.8.0",
+    "eslint-config-next": "^16.3.0",
     "highlight.js": "^11.8.0",
-    "next": "^15.5.19",
+    "next": "^16.2.12",
     "react": "18.2.0",
     "react-dom": "18.2.0",
     "typescript": "5.1.6"
   },
   "devDependencies": {
-    "@opennextjs/cloudflare": "^1.20.1",
     "eslint-config-prettier": "^8.8.0",
-    "node-addon-api": "^8.9.0",
-    "node-gyp": "^13.0.0",
-    "prettier": "3.0.0",
-    "wrangler": "^4.105.0"
+    "prettier": "3.0.0"
   },
   "allowScripts": {
     "unrs-resolver@1.11.1": true,
-    "es5-ext@0.10.64": true,
-    "sharp@0.34.5": true,
-    "esbuild@0.25.4": true,
-    "esbuild@0.28.1": true,
-    "fsevents@2.3.3": true,
-    "sharp@0.35.2": true,
-    "workerd@1.20260722.1": true
+    "es5-ext@0.10.64": true
   }
 }

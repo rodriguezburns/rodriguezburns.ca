@@ -15,5 +15,3 @@ module.exports = nextConfig = {
   assetPrefix: ASSET_PREFIX,
   basePath: BASE_PATH,
 };
-
-import("@opennextjs/cloudflare").then((m) => m.initOpenNextCloudflareForDev());
