@@ -4,14 +4,14 @@
 
 // Font imports
 @font-face {
-  font-family: "SplineSansMono";
-  src: url("/assets/fonts/SplineSansMono-VariableFont_wght.ttf");
+  font-family: "VictorMonoVar";
+  src: url("/assets/fonts/VictorMono-VariableFont_wght.ttf");
   font-style: normal;
 }
 
 @font-face {
-  font-family: "SplineSansMono";
-  src: url("/assets/fonts/SplineSansMono-Italic-VariableFont_wght.ttf");
+  font-family: "VictorMonoVar";
+  src: url("/assets/fonts/VictorMono-Italic-VariableFont_wght.ttf");
   font-style: italic;
 }
 
@@ -140,7 +140,8 @@ $colour-fg-disabled: oklch(from $colour-accent 0.5 0.01 h); // disabled
 
 :root {
   color-scheme: dark;
-  font-family: "SplineSansMono", monospace;
+  font-family: "VictorMonoVar", monospace;
+  font-size: 11pt;
 }
 
 // define backdrop for all pages (not content)
@@ -327,7 +328,7 @@ img.cr-image {
 }
 
 .cr-footnote {
-  font-size: small;
+  font-size: 9pt;
   color: $colour-fg-3;
 }
 
@@ -410,7 +411,7 @@ ul {
 .cr-code {
   border-left: 1px solid $colour-fg-2;
   background-color: $colour-bg-2;
-  font-family: "SplineSansMono", monospace;
+  font-family: "VictorMonoVar", monospace;
   padding: 15px;
   margin-top: 20px;
   margin-bottom: 20px;
@@ -427,7 +428,7 @@ ul {
 
 // word art styling
 .cr-code-name {
-  font-family: "SplineSansMono", monospace;
+  font-family: "VictorMonoVar", monospace;
   font-size: 1.699cqw;
   padding: 1px 0;
   white-space: preserve nowrap;
@@ -453,10 +454,7 @@ ul {
   *display: inline;
   zoom: 1;
   padding-top: 3px;
-  image-rendering: auto;
-  image-rendering: crisp-edges;
   image-rendering: pixelated;
-  image-rendering: -webkit-optimize-contrast;
 }
 
 // badge bar styling
