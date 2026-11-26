@@ -30,18 +30,10 @@ export default function Home() {
         icon="brand-flickr"
       />
       <ExtButton
-        href="https://bsky.app/profile/sgertuuiop.bsky.social"
-        title="Bluesky †"
-        icon="brand-bluesky"
+        href="https://gitlab.com/rodriguezburns"
+        title="GitLab"
+        icon="brand-gitlab"
       />
-      <ExtButton
-        href="https://codeberg.org/rodriguezburns"
-        title="Codeberg"
-        icon="brand-git"
-      />
-      <p className="cr-footnote">
-        † I don&apos;t really use Bluesky. But I have an account!
-      </p>
     </Layout>
   );
 }
